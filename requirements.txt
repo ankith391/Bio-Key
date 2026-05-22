@@ -1,0 +1,25 @@
+# GUI and theming
+customtkinter
+tk
+pillow
+
+# Camera + ML
+opencv-python
+opencv-contrib-python
+numpy
+
+# Serial communication (NodeMCU)
+pyserial
+
+# Text-to-speech
+pyttsx3
+
+# Network requests (Telegram API)
+requests
+
+# Database
+#sqlite3  # comes built-in with Python, no install needed
+
+# Face recognition utilities
+scikit-learn==1.0.2  # avoids compatibility issues
+#pip install -r requirements.txt
